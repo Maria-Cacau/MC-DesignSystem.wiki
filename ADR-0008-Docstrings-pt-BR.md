@@ -15,3 +15,5 @@ Docstrings em pt-BR (identificadores em inglês), no estilo da documentação da
 
 - Docstring obrigatória em todo item público.
 - Seções `Args:`/`Returns:`/`Raises:` só quando a prosa não dá conta, com palavras-chave em inglês.
+  **Atualização (13/12/2026):** os parâmetros não óbvios do construtor vão sempre em `Args:`, na docstring
+  da classe, porque o gerador de documentação lê a descrição dali.
