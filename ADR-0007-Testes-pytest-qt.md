@@ -9,7 +9,7 @@ O padrão de testes da casa vem do `unittest`, mas widgets Qt precisam de `QAppl
 
 ## Decisão
 
-pytest + pytest-qt (exceção aceita por causa do `qtbot`), com Given/When/Then em todo teste e mocks/spies públicos em `tests/mocks/`. Regras em [testing.md](Testes).
+pytest + pytest-qt (exceção aceita por causa do `qtbot`), com Given/When/Then em todo teste e mocks/spies públicos em `tests/mocks/`. Regras em [Testes](Testes).
 
 ## Consequências
 

@@ -14,3 +14,4 @@ Registros de decisão (ADR). Decisão registrada não é reaberta sem motivo nov
 | [0008](ADR-0008-Docstrings-pt-BR) | Docstrings em pt-BR, inspiradas na Apple |
 | [0009](ADR-0009-Dialogo-nativo-com-DS) | Diálogo nativo do Windows vestido com o DS |
 | [0010](ADR-0010-Fluxo-de-branches) | Fluxo de branches: épica com merge commit, main só squash |
+| [0011](ADR-0011-Site-de-documentacao) | Site de documentação gerado do código |
