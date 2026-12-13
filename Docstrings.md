@@ -23,6 +23,9 @@ identificadores em inglês.
 5. **Em funções, `Args:`/`Returns:`/`Raises:`** só quando a prosa não dá conta (vários parâmetros não
    óbvios, exceção que o chamador deve tratar). Palavras-chave **em inglês**: são as que IDE,
    Sphinx/napoleon e mkdocstrings reconhecem; o conteúdo segue em pt-BR.
+   **Todo componente tem as seções `Quando usar:`, `Quando evitar:` e `Acessibilidade:`**, com itens em
+   `- `, antes de `Args:`, e um exemplo em `python`. O site de documentação lê dali, e a CI falha sem elas.
+   Em `Quando evitar:`, diga o que usar no lugar; em `Acessibilidade:`, só o que foi testado.
 6. **Módulo e pacote**: uma linha dizendo o que reúnem (D100/D104). Módulo `_privado` também leva,
    por consistência — o ruff não exige.
 7. **Tipo público definido em módulo `_privado`** (ex.: `DSPalette` em `_palette.py`, reexportado em
