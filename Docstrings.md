@@ -16,11 +16,13 @@ identificadores em inglês.
    disso, não existe.
 3. **Exemplo** (só tipos principais — componentes e tokens de entrada): bloco ```` ```python ```` curto,
    que mostra o uso típico. Markdown cercado, não doctest: os exemplos dependem de `QApplication`.
-4. **Parâmetros do construtor vão na docstring da classe**, citados em `` `crase` `` dentro da
-   discussão — só os que não são óbvios. `__init__` não leva docstring (D107 ignorado).
-5. **Seções `Args:`/`Returns:`/`Raises:`** só quando a prosa não dá conta (função com vários
-   parâmetros não óbvios, exceção que o chamador deve tratar). Palavras-chave **em inglês**: são as
-   que IDE, Sphinx/napoleon e mkdocstrings reconhecem; o conteúdo segue em pt-BR.
+4. **Parâmetros do construtor vão na docstring da classe, na seção `Args:`**, depois da discussão e
+   antes do exemplo. É dela que o gerador de documentação tira a descrição de cada um. Entram só os que
+   não são óbvios: `title`, `label` e `placeholder` ficam sem texto, e o que já tem propriedade com
+   docstring não se repete. `__init__` não leva docstring (D107 ignorado).
+5. **Em funções, `Args:`/`Returns:`/`Raises:`** só quando a prosa não dá conta (vários parâmetros não
+   óbvios, exceção que o chamador deve tratar). Palavras-chave **em inglês**: são as que IDE,
+   Sphinx/napoleon e mkdocstrings reconhecem; o conteúdo segue em pt-BR.
 6. **Módulo e pacote**: uma linha dizendo o que reúnem (D100/D104). Módulo `_privado` também leva,
    por consistência — o ruff não exige.
 7. **Tipo público definido em módulo `_privado`** (ex.: `DSPalette` em `_palette.py`, reexportado em
