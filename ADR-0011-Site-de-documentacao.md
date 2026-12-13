@@ -11,7 +11,7 @@ Para saber o que o design system tem e como usar, era preciso ler o código. As 
 
 O site nasce do código a cada versão: docstrings, stories, imagens aprovadas e tokens. Quando usar, quando evitar e acessibilidade ficam na docstring do componente.
 
-As regras e as decisões continuam nesta wiki, e o site lê daqui na montagem: o repositório do pacote não guarda documentação em Markdown nem HTML. O `_Sidebar.md` define as abas, a ordem e os nomes; página fora dele não vai para o site.
+As regras e as decisões continuam nesta wiki, e o site lê daqui na montagem: o repositório do pacote não guarda documentação em Markdown nem HTML. A wiki só guarda os textos; quais entram, em que aba e com que nome é decisão do site, em `docs_site/catalog.py`.
 
 O motor é o Zensical. As imagens e as tabelas saem de um script nosso, para não depender dele.
 
