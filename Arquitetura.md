@@ -8,7 +8,7 @@ Tudo em `src/mc_designsystem/`:
 |---|---|
 | `tokens/` | Cores, tipografia, layout, paleta, status, ícones e fontes |
 | `components/` | Um pacote por família (`buttons/`, `dialogs/`, `inputs/`…) |
-| `helpers/` | Utilitários reaproveitáveis (máscaras, seleção, validadores, scrollbar) |
+| `helpers/` | Utilitários reaproveitáveis (identificadores, máscaras, seleção, validadores, hover) |
 | `motion/` | Animações |
 | `handlers/` | Controladores de comportamento (ex.: loading) |
 
