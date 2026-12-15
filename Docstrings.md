@@ -41,22 +41,22 @@ identificadores em inglês.
 
 ## Configuração do ruff
 
-Configuração que o repositório usa (`pyproject.toml`): `extend-select = ["D"]`, D105 e D107 ignoradas, `convention = "google"` e testes fora da checagem.
+Configuração que o repositório usa (`ruff.toml`, na raiz: com ele o ruff ignora qualquer `[tool.ruff]` do `pyproject.toml`): a regra `D` ligada, D105 e D107 ignoradas, `convention = "google"` e testes fora da checagem.
 
 `convention = "google"`: já desliga as regras que conflitam entre si e com a forma acima
 (D203/D213, D401 "modo imperativo" — inútil em pt-BR —, D407 etc.) e só valida `Args:` quando a
 seção existe (D417).
 
 ```toml
-[tool.ruff.lint]
-extend-select = ["D"]
+[lint]
+select = ["D"]   # entre as outras regras do arquivo
 # D105 (dunder) e D107 (__init__): parâmetros ficam na docstring da classe
-extend-ignore = ["D105", "D107"]
+ignore = ["D105", "D107"]
 
-[tool.ruff.lint.pydocstyle]
+[lint.pydocstyle]
 convention = "google"
 
-[tool.ruff.lint.per-file-ignores]
+[lint.per-file-ignores]
 "__init__.py" = ["F401"]
 "tests/**" = ["D"]
 "src/mc_designsystem/tokens/_palette.py" = ["RUF009"]
