@@ -15,3 +15,7 @@ Design system da Maria Cacau como pacote Python (`mc-designsystem` no PyPI, impo
 ## Decisões
 
 Registros de decisão (ADR) em [[Decisões]]. Decisão registrada não é reaberta sem motivo novo.
+
+## Vindo da 1.x
+
+A API inteira mudou na 2.0.0, sem camada de compatibilidade: um app na 1.x fica com a versão fixada até migrar as telas.
