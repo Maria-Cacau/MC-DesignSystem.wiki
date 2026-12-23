@@ -6,6 +6,16 @@
 - **O DS não faz lógica de cor**: nada de escolher cor pela claridade ou pelo contraste. Ver [ADR 0002](ADR-0002-Paleta-sem-logica-de-cor).
 - **Customizar = passar outra paleta.** Atalhos como `DSPalette.from_accent(color, on_color=...)` só derivam valores fixos da cor recebida — `fill_hover = color.darker(110)` e `tint` com alpha fixo — sem lógica de escolha de cor. O consumidor passa `on_color` explicitamente.
 
+```python
+from PyQt6.QtGui import QColor
+
+from mc_designsystem.components import DSButton
+from mc_designsystem.tokens import DSPalette
+
+green = DSPalette(fill=QColor("#2F7D4F"), fill_hover=QColor("#256340"))
+confirm = DSButton("Confirmar", palette=green)
+```
+
 ## Opacidade
 
 - **Token não tem opacidade** — só cores sólidas. O alpha é aplicado no componente. Ver [ADR 0003](ADR-0003-Sem-opacidade-em-tokens).
