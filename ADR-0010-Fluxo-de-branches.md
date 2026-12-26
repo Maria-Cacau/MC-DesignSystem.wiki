@@ -1,5 +1,7 @@
 # 0010 — Fluxo de branches: épica com merge commit, main só squash
 
+Trabalho de versão MAJOR vai para uma branch épica, com merge commit; na `main`, só squash.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

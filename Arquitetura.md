@@ -1,5 +1,7 @@
 # Arquitetura
 
+Como o pacote é dividido em camadas e as regras de nomes, mixins e assets.
+
 ## Camadas
 
 Tudo em `src/mc_designsystem/`:

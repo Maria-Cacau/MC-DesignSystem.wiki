@@ -1,5 +1,7 @@
 # 0011 — Site de documentação gerado do código
 
+O site de documentação é gerado do código a cada versão, com as regras e as decisões lidas desta wiki.
+
 - **Data:** 2026-12-13
 - **Status:** aceita
 

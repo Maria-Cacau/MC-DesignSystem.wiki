@@ -1,5 +1,7 @@
 # 0006 — Assets centralizados no MC-Assets
 
+Imagens e fontes compartilhadas ficam no repositório MC-Assets.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

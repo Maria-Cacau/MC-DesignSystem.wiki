@@ -1,5 +1,7 @@
 # 0007 — Testes com pytest + pytest-qt
 
+Os testes usam pytest com pytest-qt.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

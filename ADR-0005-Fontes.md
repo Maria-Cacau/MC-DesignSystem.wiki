@@ -1,5 +1,7 @@
 # 0005 — Fontes
 
+De onde vêm as fontes de texto, de código e de ícones que o design system usa.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

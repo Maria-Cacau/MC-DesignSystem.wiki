@@ -1,5 +1,7 @@
 # 0004 — Snapshots gerados e comparados só no Windows
 
+As imagens de snapshot são geradas e comparadas só no runner Windows da CI.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

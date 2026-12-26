@@ -1,5 +1,7 @@
 # 0003 — Sem opacidade em tokens
 
+Os tokens são cores sólidas, e a opacidade é aplicada pelo componente.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

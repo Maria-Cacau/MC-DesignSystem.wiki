@@ -1,5 +1,7 @@
 # Testes
 
+Como os testes unitários e de snapshot do design system são escritos e organizados.
+
 Decisão: [ADR 0007](ADR-0007-Testes-pytest-qt). Como rodar: [CONTRIBUTING.md](https://github.com/Maria-Cacau/MC-DesignSystem/blob/main/CONTRIBUTING.md#testes-locais).
 
 ## Unitários
