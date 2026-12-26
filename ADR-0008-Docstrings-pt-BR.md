@@ -1,5 +1,7 @@
 # 0008 — Docstrings em pt-BR, inspiradas na Apple
 
+As docstrings são em português, no estilo da documentação da Apple.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

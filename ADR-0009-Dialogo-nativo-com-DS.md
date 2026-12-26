@@ -1,5 +1,7 @@
 # 0009 — Diálogo nativo do Windows vestido com o DS
 
+Os diálogos usam a janela nativa do Windows com o visual do design system.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

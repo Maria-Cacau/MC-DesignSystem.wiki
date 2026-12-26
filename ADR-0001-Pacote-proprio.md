@@ -1,5 +1,7 @@
 # 0001 — DS como pacote Python em repositório próprio
 
+O design system vive em um repositório próprio e é publicado no PyPI.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 

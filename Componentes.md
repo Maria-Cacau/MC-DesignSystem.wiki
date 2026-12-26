@@ -1,5 +1,7 @@
 # Componentes
 
+Regras que todo componente segue: paleta, opacidade, status, montagem e carregamento.
+
 ## Paleta
 
 - `DSPalette` é **só um grupo de cores por papel** (`DSPaletteRole`; `palette.color(role)`).

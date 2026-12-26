@@ -1,5 +1,7 @@
 # 0002 — Paleta sem lógica de cor
 
+A paleta só agrupa cores por papel; o design system não escolhe cor por claridade ou contraste.
+
 - **Data:** 2026-12-12
 - **Status:** aceita
 
